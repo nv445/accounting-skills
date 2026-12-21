@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accounting Workpapers"
+  short_description: "Build or review one or more Excel working papers"
+  default_prompt: "Use $accounting-workpapers to organize these working papers for review and trace each summary figure to its support."
