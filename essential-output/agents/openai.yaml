@@ -1,0 +1,4 @@
+interface:
+  display_name: "Essential Output"
+  short_description: "Keep what the reader needs to decide, act or verify"
+  default_prompt: "Use $essential-output to focus this deliverable on what the reader needs to decide, act or verify."
